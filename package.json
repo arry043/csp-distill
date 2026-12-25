@@ -1,0 +1,17 @@
+{
+  "name": "csp-distill",
+  "version": "1.0.0",
+  "description": "Turn a log of CSP report-only violations into a draft Content-Security-Policy, minus the browser-extension noise.",
+  "type": "module",
+  "bin": { "csp-distill": "bin/csp-distill.js" },
+  "exports": "./src/distill.js",
+  "files": ["bin", "src", "collector"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "keywords": ["csp", "content-security-policy", "report-only", "report-uri", "report-to", "security-headers"],
+  "author": "Vinay Kumar",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/vinay-tr/csp-distill.git" },
+  "bugs": "https://github.com/vinay-tr/csp-distill/issues",
+  "homepage": "https://github.com/vinay-tr/csp-distill#readme"
+}
